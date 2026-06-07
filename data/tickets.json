@@ -1,0 +1,22 @@
+[
+  {
+    "id": "TICKET-001",
+    "text": "After the latest deployment to staging, the checkout service fails to start. The logs show a missing environment variable called PAYMENT_API_URL."
+  },
+  {
+    "id": "TICKET-002",
+    "text": "Several users report that the customer dashboard is loading very slowly. Pages that usually load in two seconds now take around twenty seconds."
+  },
+  {
+    "id": "TICKET-003",
+    "text": "A new team member cannot access the internal reporting tool. They receive a 403 forbidden error after logging in with their company account."
+  },
+  {
+    "id": "TICKET-004",
+    "text": "Multiple customers are reporting that card payments are charged in production, but orders are not created in the system. This started around 30 minutes ago."
+  },
+  {
+    "id": "TICKET-005",
+    "text": "Monitoring triggered an alert because CPU usage on the production API nodes has been above 90 percent for the last 15 minutes."
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "ticket_id": "TICKET-001",
+    "classification": {
+      "category": "Infrastructure",
+      "priority": "medium",
+      "summary": "Checkout service fails to start due to missing PAYMENT_API_URL environment variable in staging deployment",
+      "recommended_action": "Verify that the PAYMENT_API_URL is correctly set and available in the staging environment before restarting the checkout service"
+    }
+  },
+  {
+    "ticket_id": "TICKET-002",
+    "classification": {
+      "category": "Performance",
+      "priority": "medium",
+      "summary": "Customer dashboard loading times have increased significantly due to slow page loads.",
+      "recommended_action": "Investigate server performance and network latency issues causing the slowdown."
+    }
+  },
+  {
+    "ticket_id": "TICKET-003",
+    "classification": {
+      "category": "AccessDenied",
+      "priority": "medium",
+      "summary": "New team member unable to access internal reporting tool due to 403 Forbidden error",
+      "recommended_action": "Verify the new team member's permissions and ensure they have the correct role assigned in the internal reporting tool."
+    }
+  },
+  {
+    "ticket_id": "TICKET-004",
+    "classification": {
+      "category": "Payment Issues",
+      "priority": "high",
+      "summary": "Card payment charges without order creation in production environment",
+      "recommended_action": "Investigate and resolve payment processing issues to ensure orders are created correctly"
+    }
+  },
+  {
+    "ticket_id": "TICKET-005",
+    "classification": {
+      "category": "Infrastructure",
+      "priority": "high",
+      "summary": "Production API nodes experiencing high CPU usage for over 15 minutes",
+      "recommended_action": "Investigate and scale up affected API nodes to reduce CPU usage"
+    }
+  }
+]
